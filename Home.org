@@ -1,5 +1,2 @@
 * Welcome to the VITALE_ENGINE wiki!
-** To learn how to compile the VITALE_ENGINE, go to the page depending on your platform.
-*** Windows
-*** MacOS
-*** Linux
+*** To learn how to compile the VITALE_ENGINE, go to the page depending on your platform.
